@@ -1,0 +1,17 @@
+{
+  "name": "gemini-live-sip",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lightweight SIP (Yemot HaMashiach) to Gemini Live WebSocket voice bridge",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
